@@ -1,0 +1,6 @@
+{
+  "name": "SurveyCAD Pro",
+  "description": "Geospatial land survey, CAD coordinate engine, surface modeler, and AutoCAD-compatible layered export system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
